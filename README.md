@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## About Me 👋
+My name is Tori Graham, and I am a first-year Computer Science Major at Spelman College from Maryland. I have a strong passion for problem-solving, innovation, and technology as tools to create meaningful change. Beyond the classroom, I am deeply committed to uplifting my communities through collaboration and service. As I continue my journey at Spelman, I look forward to growing as an advocate in spaces that merge technology with impact.
 <!--
 **torigraham5/torigraham5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
